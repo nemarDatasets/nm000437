@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NeuroListen (Listening to the Brain): sEEG auditory-reconstruction features from 5 participants, authors' per-trial HGA/LFS/BBS arrays",
-  "description": "This derivative dataset provides per-trial feature arrays from stereo-EEG recordings of five epilepsy patients passively listening to spoken Mandarin Chinese words, Mandarin digits and English words. Features include high-gamma activity, low-frequency signal and broadband representations at 200 Hz, normalised within 2 s windows after removal of epileptiform contacts and bipolar re-referencing. It supports research on neural decoding and auditory/speech reconstruction from intracranial signals.",
-  "methods_description": "Five patients with epilepsy (native Mandarin speakers, ages 25-40) listened passively to 2 s spoken words (44 Mandarin words, 10 digits, 20 English words). sEEG was recorded with Sinovation SDE-10/12/16 shafts on a Nihon Kohden EEG-1200 at 1000 Hz, with stimulus markers sent to a DC channel. Contacts with epileptiform activity were removed, signals were bipolar re-referenced, and HGA (70-150 Hz), LFS (low-pass 100 Hz) and broadband features were computed at 200 Hz and normalised per 2 s window.",
+  "description": "Per-trial stereo-EEG (sEEG) feature arrays from five patients with epilepsy who passively listened to spoken Mandarin words, Mandarin digits and English words (2 s per stimulus). The derivative release provides high-gamma activity (HGA), low-frequency signal (LFS) and a stacked broadband (BBS) feature set at 200 Hz. These were re-packaged as epoched BrainVision files with stimulus audio and mel-spectrograms. The data support auditory/speech reconstruction and neural decoding research.",
+  "methods_description": "sEEG was recorded with Sinovation SDE-10/12/16 depth electrodes (0.8 mm, 3.5 mm spacing) on a Nihon Kohden EEG-1200 at 1000 Hz, with stimulus markers sent to a DC channel. Contacts with epileptiform activity were removed and the rest bipolar re-referenced. HGA (70-150 Hz analytic amplitude) and LFS (low-pass 100 Hz) were computed at 200 Hz and normalised within each 2 s window. BBS is the HGA and LFS channels stacked.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -93,8 +93,7 @@
     ".vhdr",
     ".vmrk",
     ".wav",
-    ".yml",
     ".zip"
   ],
-  "source_hash": "e83754a9ef12b648f806d756e2ec3fe4aec3ab62084c64e251e3b316d2740460"
+  "source_hash": "e80f308f8cc2e637a3a7f58a82b2500fd624cec89b32c6579cbc43dfe0ba89b2"
 }
